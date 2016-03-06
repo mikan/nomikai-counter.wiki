@@ -1,5 +1,11 @@
 Welcome to the nomikai-counter wiki!
 
-Configuration notes
+Customize your Nomikai Counter
 
-* [mod_proxy](Apache-mod_proxy-Configuration)
+* [MongoDB Configuration](Custom-MongoDB-Configuration)
+* [HTML Footer Configuration](Custom-Copyright-Configuration)
+
+Server setup samples
+
+* [Run as systemd](Run-as-systemd)
+* [Apache mod_proxy Configuration](Apache-mod_proxy-Configuration)
