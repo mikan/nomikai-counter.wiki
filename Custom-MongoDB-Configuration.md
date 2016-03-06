@@ -8,3 +8,5 @@ spring.data.mongodb.host=localhost
 ```
 
 Restart application after changes it.
+
+*NOTE:* `nc.properties` is created automatically at the first launch. When you update configuration before first launch, please create it manually.
