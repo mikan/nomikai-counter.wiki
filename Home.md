@@ -1,11 +1,15 @@
 Welcome to the nomikai-counter wiki!
 
-Customize your Nomikai Counter
+### DEMO
+
+**http://nomikai.tasktoys.com/** (Free to use, serving on [TASKTOYS](www.tasktoys.com) server)
+
+### Customize your Nomikai Counter
 
 * [MongoDB Configuration](Custom-MongoDB-Configuration)
 * [HTML Footer Configuration](Custom-Copyright-Configuration)
 
-Server setup samples
+### Server setup guides
 
 * [Run as systemd](Run-as-systemd)
 * [Apache mod_proxy Configuration](Apache-mod_proxy-Configuration)
