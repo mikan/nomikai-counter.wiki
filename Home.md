@@ -2,7 +2,7 @@ Welcome to the nomikai-counter wiki!
 
 ### DEMO
 
-**http://nomikai.tasktoys.com/** (Free to use, serving on [TASKTOYS](www.tasktoys.com) server)
+(Closed)
 
 ### Customize your Nomikai Counter
 
